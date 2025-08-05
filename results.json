@@ -1,0 +1,74 @@
+[
+  {
+    "name1": "mama",
+    "score1": 49,
+    "name2": "baba",
+    "score2": 84,
+    "average": 67,
+    "message": "You both are a great match"
+  },
+  {
+    "name1": "mama",
+    "score1": 2,
+    "name2": "baba",
+    "score2": 32,
+    "average": 17,
+    "message": "Uh-oh... Maybe stay friends"
+  },
+  {
+    "name1": "mama",
+    "score1": 26,
+    "name2": "baba",
+    "score2": 0,
+    "average": 13,
+    "message": "Uh-oh... Maybe stay friends"
+  },
+  {
+    "name1": "mama",
+    "score1": 49,
+    "name2": "baba",
+    "score2": 9,
+    "average": 29,
+    "message": "Uh-oh... Maybe stay friends"
+  },
+  {
+    "name1": "mama",
+    "score1": 32,
+    "name2": "baba",
+    "score2": 7,
+    "average": 20,
+    "message": "Uh-oh... Maybe stay friends"
+  },
+  {
+    "name1": "mama",
+    "score1": 8,
+    "name2": "baba",
+    "score2": 52,
+    "average": 30,
+    "message": "Uh-oh... Maybe stay friends"
+  },
+  {
+    "name1": "mama",
+    "score1": 25,
+    "name2": "baba",
+    "score2": 57,
+    "average": 41,
+    "message": "There's potential. Keep trying"
+  },
+  {
+    "name1": "mama",
+    "score1": 22,
+    "name2": "baba",
+    "score2": 100,
+    "average": 61,
+    "message": "You both are a great match"
+  },
+  {
+    "name1": "mama",
+    "score1": 2,
+    "name2": "baba",
+    "score2": 48,
+    "average": 25,
+    "message": "Uh-oh... Maybe stay friends"
+  }
+]
